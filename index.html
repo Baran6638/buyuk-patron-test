@@ -105,15 +105,21 @@ body {
 			Your browser does not support JavaScript.
 		</noscript>
 
-		<div id="status">
+		<div id="status" style="background: #070C18 url('acilis_patron.jpg') center center / cover no-repeat;">
+			<div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(7,12,24,0.86) 0%, rgba(7,12,24,0.18) 32%, rgba(7,12,24,0.22) 68%, rgba(7,12,24,0.92) 100%);pointer-events:none;"></div>
 			<img id="status-splash" class="show-image--false fullsize--true use-filter--true" src="index.png" alt="">
-			<progress id="status-progress"></progress>
-			<div id="status-notice"></div>
+			<div style="position:absolute;top:7%;left:16px;right:16px;text-align:center;z-index:2;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
+				<div style="font-size:clamp(30px,8vw,46px);font-weight:800;letter-spacing:2px;color:#FBBF24;text-shadow:0 4px 18px rgba(0,0,0,0.85);">BÜYÜK PATRON</div>
+				<div style="margin-top:8px;font-size:clamp(14px,3.8vw,18px);color:#F8FAFC;text-shadow:0 2px 10px rgba(0,0,0,0.85);">Sıfırdan zirveye, kendi imparatorluğunu kur.</div>
+			</div>
+			<progress id="status-progress" style="z-index:2;bottom:9%;width:72%;max-width:360px;height:12px;accent-color:#F59E0B;"></progress>
+			<div style="position:absolute;bottom:4.5%;left:16px;right:16px;text-align:center;z-index:2;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:13px;color:#CBD5E1;">Yükleniyor...</div>
+			<div id="status-notice" style="z-index:3;"></div>
 		</div>
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":7521272,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":8134976,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
